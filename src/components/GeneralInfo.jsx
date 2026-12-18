@@ -76,7 +76,6 @@ export default function GeneralInfo() {
                 <p>Phone number: <b>{inputPhoneNumber}</b></p>
                 <button 
                     type="button" 
-                    className="edit-btn" 
                     onClick={handleEditGeneralInfo}>
                     Edit
                 </button>
