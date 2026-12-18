@@ -1,3 +1,4 @@
+import Field from "./Field.jsx";
 import { useState } from "react";
 
 export default function GeneralInfo() {
@@ -35,32 +36,29 @@ export default function GeneralInfo() {
                 <h2>General info</h2>
 
                 <form onSubmit={handleSubmit}>
-                    <label htmlFor="first-name">First name:
-                        <input 
-                            type="text"
-                            value={inputFirstName}
-                            onChange={handleFirstName} 
-                            id="first-name"
-                        />
-                    </label>
+                    <Field 
+                        id="first-name"
+                        text="First-name: "
+                        type="text"
+                        value={inputFirstName}
+                        onChange={handleFirstName}
+                    />
 
-                    <label htmlFor="email">Email:
-                        <input 
-                            type="email"
-                            value={inputEmail}
-                            onChange={handleEmail} 
-                            id="email"
-                        />
-                    </label>        
+                    <Field 
+                        id="email"
+                        text="Email: "
+                        type="email"
+                        value={inputEmail}
+                        onChange={handleEmail}
+                    />    
 
-                    <label htmlFor="phone">Phone number:
-                        <input 
-                            type="tel"
-                            value={inputPhoneNumber}
-                            onChange={handlePhoneNumber} 
-                            id="phone"
-                        />
-                    </label>
+                    <Field 
+                        id="phone"
+                        text="Phone number: "
+                        type="tel"
+                        value={inputPhoneNumber}
+                        onChange={handlePhoneNumber}
+                    />                                           
 
                     <button type="submit">Submit</button>
                 </form>
