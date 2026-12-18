@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Field from "./Field.jsx";
 
 export default function Education() {
     const [inputSchool, setInputSchool] = useState('');
@@ -40,41 +41,38 @@ export default function Education() {
                 <h2>Education</h2>
 
                 <form onSubmit={handleSubmit}>
-                    <label htmlFor="school">School: 
-                        <input 
-                            type="text"
-                            value={inputSchool}
-                            onChange={handleSchool} 
-                            id="school"
-                        />
-                    </label>
+                    
+                    <Field 
+                        id="school"
+                        text="School: "
+                        type="text"
+                        value={inputSchool}
+                        onChange={handleSchool}
+                    />
 
-                    <label htmlFor="degree">Degree:
-                        <input 
-                            type="text"
-                            value={inputDegree}
-                            onChange={handleDegree} 
-                            id="degree"
-                        />
-                    </label>        
+                    <Field 
+                        id="degree"
+                        text="Degree: "
+                        type="text"
+                        value={inputDegree}
+                        onChange={handleDegree}
+                    />     
 
-                    <label htmlFor="startStudy">Start date of study:
-                        <input 
-                            type="date"
-                            value={inputStartDateOfStudy}
-                            onChange={handleStartDateOfStudy} 
-                            id="startStudy"
-                        />
-                    </label>
+                    <Field 
+                        id="startStudy"
+                        text="Start date of study: "
+                        type="date"
+                        value={inputStartDateOfStudy}
+                        onChange={handleStartDateOfStudy}
+                    />
 
-                    <label htmlFor="endStudy">End date of study:
-                        <input 
-                            type="date"
-                            value={inputEndDateOfStudy}
-                            onChange={handleEndDateOfStudy} 
-                            id="endStudy"
-                        />
-                    </label>                    
+                    <Field 
+                        id="endStudy"
+                        text="End date of study: "
+                        type="date"
+                        value={inputEndDateOfStudy}
+                        onChange={handleEndDateOfStudy}
+                    />                                                                             
 
                     <button type="submit">Submit</button>
                 </form>
