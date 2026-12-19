@@ -1,0 +1,31 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Armata", 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(to top, #CDB4DB, #ffc8dd, #ffafcc, #bde0fe, #a2d2ff);
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+
+
+    display: grid;
+    place-items: center;
+}
+
+.glass {
+    padding: 2rem;
+
+    background-color: rgba(255,255,255, .4);
+    backdrop-filter: blur(20px);
+    box-shadow: 0px 0px 20px 10px rgba(0,0,0,.2);
+
+    border: 1px solid rgba(232, 226, 255, 0.4);
+    border-radius: 1rem;
+}
