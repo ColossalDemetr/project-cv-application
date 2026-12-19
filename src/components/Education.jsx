@@ -37,7 +37,7 @@ export default function Education() {
 
     if (!isSubmitted) {
         return(
-            <div>
+            <div className="fieldE">
                 <h2>Education</h2>
 
                 <form onSubmit={handleSubmit}>
@@ -74,7 +74,7 @@ export default function Education() {
                         onChange={handleEndDateOfStudy}
                     />                                                                             
 
-                    <button type="submit">Submit</button>
+                    <button type="submit" className="submit-btn">Submit</button>
                 </form>
 
             </div>
@@ -92,7 +92,8 @@ export default function Education() {
                 </p>
                 <button 
                     type="button" 
-                    onClick={handleEditEducation}>
+                    onClick={handleEditEducation}
+                    className="edit-btn">
                     Edit
                 </button>
             </div>

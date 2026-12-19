@@ -32,7 +32,7 @@ export default function GeneralInfo() {
 
     if (!isSubmitted) {
         return(
-            <div>
+            <div className="fieldInfo">
                 <h2>General info</h2>
 
                 <form onSubmit={handleSubmit}>
@@ -60,7 +60,7 @@ export default function GeneralInfo() {
                         onChange={handlePhoneNumber}
                     />                                           
 
-                    <button type="submit">Submit</button>
+                    <button type="submit" className="submit-btn">Submit</button>
                 </form>
 
             </div>
@@ -74,7 +74,8 @@ export default function GeneralInfo() {
                 <p>Phone number: <b>{inputPhoneNumber}</b></p>
                 <button 
                     type="button" 
-                    onClick={handleEditGeneralInfo}>
+                    onClick={handleEditGeneralInfo}
+                    className="edit-btn">
                     Edit
                 </button>
             </div>

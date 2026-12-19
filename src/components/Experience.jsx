@@ -38,7 +38,7 @@ export default function Experience() {
 
     if (!isSubmitted) {
         return(
-            <div>
+            <div className="fieldEXP">
                 <h2>Commercial Experience</h2>
 
                 <form onSubmit={handleSubmitted}>
@@ -82,7 +82,7 @@ export default function Experience() {
                         onChange={handleEndDate}
                     />  
 
-                    <button type="submit">Submit</button>  
+                    <button type="submit" className="submit-btn">Submit</button>  
                 </form>
                                           
 
@@ -102,7 +102,8 @@ export default function Experience() {
                 </p>
                 <button 
                     type="button" 
-                    onClick={handleChanges}>
+                    onClick={handleChanges}
+                    className="edit-btn">
                     Edit
                 </button>
             </div>

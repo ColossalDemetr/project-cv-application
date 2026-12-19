@@ -1,7 +1,7 @@
 export default function Field({id, text, type, value, onChange}) {
     if (type === 'textarea') {
         return (
-            <div>
+            <section>
                 <label htmlFor={id}>{text}
                     <textarea 
                         value={value}
@@ -9,11 +9,11 @@ export default function Field({id, text, type, value, onChange}) {
                         id={id}
                     />
                 </label>
-            </div>            
+            </section>            
         );
     } else {
         return (
-            <div>
+            <section>
                 <label htmlFor={id}>{text}
                     <input 
                         type={type}
@@ -22,7 +22,7 @@ export default function Field({id, text, type, value, onChange}) {
                         id={id}
                     />
                 </label>
-            </div>
+            </section>
 
         )
     }
