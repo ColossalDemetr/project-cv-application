@@ -1,10 +1,9 @@
 export default function Field({id, text, type, value, onChange}) {
-    if (id === 'responsibilities') {
+    if (type === 'textarea') {
         return (
             <div>
                 <label htmlFor={id}>{text}
                     <textarea 
-                        type={type}
                         value={value}
                         onChange={onChange} 
                         id={id}

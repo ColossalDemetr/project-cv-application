@@ -61,7 +61,7 @@ export default function Experience() {
                     <Field 
                         id="responsibilities"
                         text="Responsibilities due to title: "
-                        type="text"
+                        type="textarea"
                         value={inputResponsibilities}
                         onChange={handleResponsibilities}
                     />
