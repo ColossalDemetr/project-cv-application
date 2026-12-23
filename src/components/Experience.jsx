@@ -38,51 +38,54 @@ export default function Experience() {
 
     if (!isSubmitted) {
         return(
-            <div className="fieldEXP">
+            <div className="fieldFull fieldEXP">
                 <h2>Commercial Experience</h2>
 
                 <form onSubmit={handleSubmitted}>
-                    <Field 
-                        id="company-name"
-                        text="Company name: "
-                        type="text"
-                        value={inputCompanyName}
-                        onChange={handleCompanyName}
-                    />
+                    <div className="field fieldExperience">
+                        <Field 
+                            id="company-name"
+                            text="Company name: "
+                            type="text"
+                            value={inputCompanyName}
+                            onChange={handleCompanyName}
+                        />
 
-                    <Field 
-                        id="position"
-                        text="Position title: "
-                        type="text"
-                        value={inputCompanyTitle}
-                        onChange={handleCompanyTitle}
-                    />
+                        <Field 
+                            id="position"
+                            text="Position title: "
+                            type="text"
+                            value={inputCompanyTitle}
+                            onChange={handleCompanyTitle}
+                        />
 
-                    <Field 
-                        id="responsibilities"
-                        text="Responsibilities due to title: "
-                        type="textarea"
-                        value={inputResponsibilities}
-                        onChange={handleResponsibilities}
-                    />
+                        <Field 
+                            id="responsibilities"
+                            text="Responsibilities due to title: "
+                            type="textarea"
+                            value={inputResponsibilities}
+                            onChange={handleResponsibilities}
+                        />
 
-                    <Field 
-                        id="startExperienceDate"
-                        text="Start date of work: "
-                        type="date"
-                        value={inputStartDate}
-                        onChange={handleStartDate}
-                    />    
+                        <Field 
+                            id="startExperienceDate"
+                            text="Start date of work: "
+                            type="date"
+                            value={inputStartDate}
+                            onChange={handleStartDate}
+                        />    
 
-                    <Field 
-                        id="endExperienceDate"
-                        text="End date of work: "
-                        type="date"
-                        value={inputEndDate}
-                        onChange={handleEndDate}
-                    />  
+                        <Field 
+                            id="endExperienceDate"
+                            text="End date of work: "
+                            type="date"
+                            value={inputEndDate}
+                            onChange={handleEndDate}
+                        />  
+                    </div>
 
-                    <button type="submit" className="submit-btn">Submit</button>  
+
+                    <button type="submit" className="submit-btn btn">Submit</button>  
                 </form>
                                           
 
@@ -90,7 +93,7 @@ export default function Experience() {
         );
     } else {
         return(
-            <div>
+            <div className="fieldFull fieldDone">
                 <h2>Commercial Experience</h2>
                 <p>Company name:  <b>{inputCompanyName}</b></p>
                 <p>Position title: <b>{inputCompanyTitle}</b></p>
@@ -103,7 +106,7 @@ export default function Experience() {
                 <button 
                     type="button" 
                     onClick={handleChanges}
-                    className="edit-btn">
+                    className="edit-btn btn">
                     Edit
                 </button>
             </div>

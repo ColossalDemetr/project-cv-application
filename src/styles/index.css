@@ -2,10 +2,10 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  font-family: "Armata", 'Segoe UI', sans-serif;
 }
 
 body {
-  font-family: "Armata", 'Segoe UI', sans-serif;
   min-height: 100vh;
   background: linear-gradient(to top, #CDB4DB, #ffc8dd, #ffafcc, #bde0fe, #a2d2ff);
 }
@@ -13,19 +13,222 @@ body {
 #root {
     width: 100%;
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    margin-top: 3rem;
+    align-items: center;
+    gap: 2rem;
+}
 
 
-    display: grid;
-    place-items: center;
+@keyframes pulse {
+    from { background-position: top; }
+    to   { background-position: bottom; }
+}
+
+.cvCreatorTag > h2 {
+    font-size: 5rem;
+    background: linear-gradient(to left, #b691ca, #fa9fc2, #ff85b1);
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 1rem rgba(0,0,0,.4));
+
+    background-size: 300% 100%;
+    animation: pulse 2s infinite alternate;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 3rem;
 }
 
 .glass {
     padding: 2rem;
+    padding-top: 10rem;
 
     background-color: rgba(255,255,255, .4);
     backdrop-filter: blur(20px);
     box-shadow: 0px 0px 20px 10px rgba(0,0,0,.2);
 
     border: 1px solid rgba(232, 226, 255, 0.4);
-    border-radius: 1rem;
+    border-radius: 2rem;
+
+    width: 30vw;
+    min-height: 70vh;
+
+    position: relative;
+
+    display: grid;
+    align-items: stretch;
+    
+}
+
+.fieldFull {
+    display:flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.fieldFull > h2 {
+    position: absolute;
+    top: 1rem;
+    left: 50%;
+    transform: translate(-50%);
+
+    font-size: 2.6rem;
+}
+
+.datesWrapper {
+    display: flex;
+    gap:1rem;
+}
+
+
+.labels {
+    display: flex;
+    flex-direction: column;
+}
+
+.inputs:user-invalid {
+    border: 1px solid tomato;
+}
+
+.inputs:user-valid {
+    border: 1px solid #a0db8e;
+}
+
+.inputs {
+    border: none;
+    box-shadow: inset 0 0 0 1px transparent,
+                0 0 5px 0px rgba(0,0,0,.3);
+
+    padding: 7px;
+    border-radius: 7px;
+
+    transition: box-shadow 300ms;
+}
+
+.inputs:hover {
+    box-shadow: inset 0 0 0 1px rgba(109, 96, 159, 0.5),
+                0 0 5px 0px transparent;
+                
+}
+
+.inputs:focus {
+    outline: none;
+    box-shadow: inset 0 0 0 1.5px rgba(109, 96, 159, 1),
+                0 0 5px 0px transparent;
+}
+
+.field {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.fieldFull > form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex:1;
+}
+
+.btn {
+    cursor:pointer;
+    border:none;
+    padding: 1rem;
+    border-radius: 5rem;
+
+    box-shadow: 0 0 5px 0px rgba(0,0,0,.3);
+
+    background: linear-gradient(to left, #d19ded, #fba1c3, #ff8db7, #bbdfff, #91caff);
+    font-size: 1rem;
+
+    margin-top: auto;
+}
+
+#responsibilities {
+    resize: vertical;
+    max-height: 100px;
+    min-height: 30px;
+
+    scrollbar-width: none;
+}
+
+.generalwrap2 {
+    display: flex;
+    gap:1rem;
+}
+
+.sections {
+    flex: 1;
+}
+
+.fieldDone {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: 1.2rem;
+    overflow-wrap: anywhere;
+}
+
+
+@media (min-width: 501px) and (max-width: 1500px) {
+    .fieldFull > h2 {
+        font-size: 1.5rem;
+    }    
+    .generalwrap2 {
+        flex-direction: column;
+    }
+    .datesWrapper {
+        display:flex;
+        gap:1rem;
+        flex-direction: column;
+    }   
+
+    .glass {
+        min-height: 80vh;
+    }
+
+    .wrapper {
+        margin: 0 5rem;
+    }
+
+    .glass {
+        width: auto;
+        min-width: 20vw;
+    }
+}
+
+@media (max-width: 850px) {
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+    }
+    .glass {
+        width: 100%;
+    }
+    .datesWrapper {
+        display:flex;
+        gap:1rem;
+        flex-direction: column;
+    }
+    .generalwrap2 {
+        flex-direction: column;
+    }
+    .fieldFull > h2 {
+        font-size: 2rem;
+    }
+
+    .cvCreatorTag {
+        text-align: center;
+    }
+
+    .cvCreatorTag > h2 {
+        font-size: 3rem;
+    }
+    
 }

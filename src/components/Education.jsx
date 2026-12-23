@@ -37,55 +37,61 @@ export default function Education() {
 
     if (!isSubmitted) {
         return(
-            <div className="fieldE">
+            <div className="fieldFull fieldE">
                 <h2>Education</h2>
 
                 <form onSubmit={handleSubmit}>
-                    
-                    <Field 
-                        id="school"
-                        text="School: "
-                        type="text"
-                        value={inputSchool}
-                        onChange={handleSchool}
-                    />
 
-                    <Field 
-                        id="degree"
-                        text="Degree: "
-                        type="text"
-                        value={inputDegree}
-                        onChange={handleDegree}
-                    />     
+                    <div className="field fieldEducation">
+                        <Field 
+                            id="school"
+                            text="School: "
+                            type="text"
+                            value={inputSchool}
+                            onChange={handleSchool}
+                        />
 
-                    <Field 
-                        id="startStudy"
-                        text="Start date of study: "
-                        type="date"
-                        value={inputStartDateOfStudy}
-                        onChange={handleStartDateOfStudy}
-                    />
+                        <Field 
+                            id="degree"
+                            text="Degree: "
+                            type="text"
+                            value={inputDegree}
+                            onChange={handleDegree}
+                        />  
+   
+                        <div className="datesWrapper">
+                            <Field 
+                                id="startStudy"
+                                text="Start date of study: "
+                                type="date"
+                                value={inputStartDateOfStudy}
+                                onChange={handleStartDateOfStudy}
+                            />
 
-                    <Field 
-                        id="endStudy"
-                        text="End date of study: "
-                        type="date"
-                        value={inputEndDateOfStudy}
-                        onChange={handleEndDateOfStudy}
-                    />                                                                             
+                            <Field 
+                                id="endStudy"
+                                text="End date of study: "
+                                type="date"
+                                value={inputEndDateOfStudy}
+                                onChange={handleEndDateOfStudy}
+                            />  
+                        </div>
+                        
+                    </div>
+                                                                          
 
-                    <button type="submit" className="submit-btn">Submit</button>
+                    <button type="submit" className="submit-btn btn">Submit</button>
                 </form>
 
             </div>
         );
     } else {
         return (
-            <div>
+            <div className="fieldFull fieldDone">
                 <h2>Education</h2>
                 <p>School attended: <b>{inputSchool}</b></p>
                 <p>Degree: <b>{inputDegree}</b></p>
-                <p>Dates of study: <br />
+                <p><i>Dates of study:</i> <br /> <br />
                     Start: <b>{inputStartDateOfStudy}</b>,
                     End: <b>{inputEndDateOfStudy}</b> 
                 
@@ -93,7 +99,7 @@ export default function Education() {
                 <button 
                     type="button" 
                     onClick={handleEditEducation}
-                    className="edit-btn">
+                    className="edit-btn btn">
                     Edit
                 </button>
             </div>
